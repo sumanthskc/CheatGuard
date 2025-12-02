@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cheating Detection (Realtime + Video Upload)</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Cheating Detection Dashboard</h1>
+
+    <div class="row">
+
+        <!-- LIVE STREAM -->
+        <div class="card">
+            <h2>Realtime Detection</h2>
+            <video id="video" autoplay muted></video>
+            <canvas id="canvas"></canvas>
+
+            <button id="startBtn">Start Stream</button>
+            <button id="stopBtn">Stop</button>
+        </div>
+
+        <!-- LOGS -->
+        <div class="card">
+            <h2>Logs</h2>
+            <div id="logs"></div>
+        </div>
+
+    </div>
+
+    <div class="card">
+        <h2>Video Upload</h2>
+        <input type="file" id="videoFile">
+        <button id="uploadBtn">Upload & Detect</button>
+
+        <pre id="output"></pre>
+    </div>
+
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
